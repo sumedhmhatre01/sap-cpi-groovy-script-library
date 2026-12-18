@@ -1,0 +1,13 @@
+Message Body:
+Purchase Order Integration
+
+Message Headers:
+SourceSystem = SAP_MM
+TargetSystem = ExternalSystem
+MessageType = PurchaseOrder
+
+Exchange Properties:
+HeadersToSet = {"SourceSystem":"SAP_MM","TargetSystem":"ExternalSystem","MessageType":"PurchaseOrder"}
+
+Other Existing Headers:
+Preserved by the script

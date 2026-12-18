@@ -1,0 +1,16 @@
+Message Body:
+Purchase Order Processing
+
+Message Headers:
+OrderID = PO-10001
+
+Exchange Properties:
+PurchaseOrderID = PO-10001
+SourcePropertyName = PurchaseOrderID
+TargetHeaderName = OrderID
+
+Other Existing Headers:
+Preserved unless the target header already exists
+
+Other Existing Exchange Properties:
+Unchanged by the script

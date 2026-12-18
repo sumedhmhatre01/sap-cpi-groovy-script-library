@@ -1,0 +1,5 @@
+{
+  "exchangeProperties": {
+    "HeadersToSet": "{\"SourceSystem\":\"SAP_MM\",\"TargetSystem\":\"ExternalSystem\",\"MessageType\":\"PurchaseOrder\"}"
+  }
+}

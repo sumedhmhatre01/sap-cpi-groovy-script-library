@@ -1,0 +1,9 @@
+{
+  "headers": {
+    "OrderID": "PO-10001"
+  },
+  "exchangeProperties": {
+    "SourceHeaderName": "OrderID",
+    "TargetPropertyName": "PurchaseOrderID"
+  }
+}

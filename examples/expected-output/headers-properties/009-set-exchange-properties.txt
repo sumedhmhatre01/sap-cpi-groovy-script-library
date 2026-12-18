@@ -1,0 +1,16 @@
+Message Body:
+Purchase Order Processing
+
+Exchange Properties:
+SourceSystem = SAP_MM
+ProcessType = PurchaseOrder
+RetryCount = 0
+ValidationRequired = true
+
+PropertiesToSet = {"SourceSystem":"SAP_MM","ProcessType":"PurchaseOrder","RetryCount":0,"ValidationRequired":true}
+
+Message Headers:
+Unchanged by the script
+
+Other Existing Exchange Properties:
+Preserved unless explicitly updated by the configuration

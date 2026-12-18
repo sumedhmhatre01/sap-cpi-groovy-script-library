@@ -1,0 +1,8 @@
+Message Body:
+Hello SAP Cloud Integration
+
+Exchange Properties:
+IsBodyEmpty = false
+
+Message Headers:
+Unchanged by the script

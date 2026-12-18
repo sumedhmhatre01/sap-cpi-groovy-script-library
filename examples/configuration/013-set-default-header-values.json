@@ -1,0 +1,10 @@
+{
+  "headers": {
+    "SourceSystem": "SAP_MM",
+    "MessageType": "",
+    "Priority": "HIGH"
+  },
+  "exchangeProperties": {
+    "DefaultHeaderValues": "{\"SourceSystem\":\"Unknown\",\"TargetSystem\":\"ExternalSystem\",\"MessageType\":\"PurchaseOrder\",\"Priority\":\"NORMAL\"}"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "headers": {
+    "OrderID": "PO-10001",
+    "SourceSystem": "SAP_MM",
+    "TemporaryHeader": "TEMP-001",
+    "DebugHeader": "Enabled"
+  },
+  "exchangeProperties": {
+    "HeadersToRemove": "[\"TemporaryHeader\",\"DebugHeader\"]"
+  }
+}

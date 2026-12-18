@@ -1,0 +1,24 @@
+Message Body:
+Purchase Order Processing
+
+Message Headers:
+SourceSystem = SAP_MM
+MessageType = PurchaseOrder
+CorrelationId = 550e8400-e29b-41d4-a716-446655440000
+
+Generated Header:
+CorrelationId
+
+Correlation Identifier Format:
+UUID Version 4
+
+Exchange Properties:
+Unchanged by the script
+
+Other Existing Headers:
+Unchanged by the script
+
+Note:
+The correlation identifier shown above is illustrative.
+A different UUID is normally generated for each new
+message requiring a correlation identifier.

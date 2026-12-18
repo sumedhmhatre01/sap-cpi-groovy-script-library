@@ -1,0 +1,24 @@
+Message Body:
+Purchase Order Processing
+
+Message Headers:
+SourceSystem = SAP_MM
+TargetSystem = external_api
+OrderID = PO-10001
+Priority = HIGH
+MessageType = PurchaseOrder
+
+Normalized Headers:
+SourceSystem
+TargetSystem
+OrderID
+Priority
+
+Unchanged Header:
+MessageType = PurchaseOrder
+
+Exchange Properties:
+HeaderNormalizationRules = {"SourceSystem":["TRIM","UPPERCASE"],"TargetSystem":["TRIM","LOWERCASE"],"OrderID":["TRIM"],"Priority":["UPPERCASE"]}
+
+Other Existing Headers and Exchange Properties:
+Unchanged by the script

@@ -1,0 +1,5 @@
+{
+  "exchangeProperties": {
+    "PropertiesToSet": "{\"SourceSystem\":\"SAP_MM\",\"ProcessType\":\"PurchaseOrder\",\"RetryCount\":0,\"ValidationRequired\":true}"
+  }
+}

@@ -1,0 +1,19 @@
+Message Body:
+Purchase Order Processing
+
+Remaining Message Headers:
+OrderID = PO-10001
+SourceSystem = SAP_MM
+
+Removed Message Headers:
+TemporaryHeader
+DebugHeader
+
+Exchange Properties:
+HeadersToRemove = ["TemporaryHeader","DebugHeader"]
+
+Other Existing Headers:
+Preserved
+
+Other Existing Exchange Properties:
+Unchanged by the script

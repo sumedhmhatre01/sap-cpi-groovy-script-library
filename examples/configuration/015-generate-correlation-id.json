@@ -1,0 +1,7 @@
+{
+  "headers": {
+    "SourceSystem": "SAP_MM",
+    "MessageType": "PurchaseOrder"
+  },
+  "exchangeProperties": {}
+}

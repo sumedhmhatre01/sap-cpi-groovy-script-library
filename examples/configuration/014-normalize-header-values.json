@@ -1,0 +1,12 @@
+{
+  "headers": {
+    "SourceSystem": "  sap_mm  ",
+    "TargetSystem": "  EXTERNAL_API  ",
+    "OrderID": "  PO-10001  ",
+    "Priority": "high",
+    "MessageType": "PurchaseOrder"
+  },
+  "exchangeProperties": {
+    "HeaderNormalizationRules": "{\"SourceSystem\":[\"TRIM\",\"UPPERCASE\"],\"TargetSystem\":[\"TRIM\",\"LOWERCASE\"],\"OrderID\":[\"TRIM\"],\"Priority\":[\"UPPERCASE\"]}"
+  }
+}

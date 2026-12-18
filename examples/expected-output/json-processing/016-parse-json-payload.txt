@@ -1,0 +1,28 @@
+Message Body:
+{
+  "EmployeeID": "EMP1001",
+  "Name": "Rahul Sharma",
+  "Department": "IT",
+  "Salary": 45000
+}
+
+Generated Exchange Property:
+ParsedJSONPayload
+
+Exchange Property Type:
+Map
+
+Parsed Values:
+EmployeeID = EMP1001
+Name = Rahul Sharma
+Department = IT
+Salary = 45000
+
+Message Body Content:
+Preserved as JSON text
+
+Existing Message Headers:
+Unchanged by the script
+
+Other Existing Exchange Properties:
+Unchanged by the script

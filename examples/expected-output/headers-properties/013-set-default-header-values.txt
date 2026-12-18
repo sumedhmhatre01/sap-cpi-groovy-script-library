@@ -1,0 +1,22 @@
+Message Body:
+Purchase Order Processing
+
+Message Headers:
+SourceSystem = SAP_MM
+TargetSystem = ExternalSystem
+MessageType = PurchaseOrder
+Priority = HIGH
+
+Default Values Assigned:
+TargetSystem = ExternalSystem
+MessageType = PurchaseOrder
+
+Existing Values Preserved:
+SourceSystem = SAP_MM
+Priority = HIGH
+
+Exchange Properties:
+DefaultHeaderValues = {"SourceSystem":"Unknown","TargetSystem":"ExternalSystem","MessageType":"PurchaseOrder","Priority":"NORMAL"}
+
+Other Existing Headers and Exchange Properties:
+Unchanged by the script

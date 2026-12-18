@@ -1,0 +1,8 @@
+Message Body:
+Updated Message
+
+Exchange Properties:
+ReplacementBody = Updated Message
+
+Message Headers:
+Unchanged by the script
