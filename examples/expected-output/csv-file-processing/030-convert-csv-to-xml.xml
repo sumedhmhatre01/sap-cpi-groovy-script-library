@@ -1,0 +1,30 @@
+<Employees>
+    <Employee>
+        <EmployeeID>EMP1001</EmployeeID>
+        <Name>Rahul Sharma</Name>
+        <Department>IT</Department>
+        <Salary>45000</Salary>
+        <Location>Mumbai, Maharashtra</Location>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1002</EmployeeID>
+        <Name>Priya Patil</Name>
+        <Department>HR</Department>
+        <Salary>40000</Salary>
+        <Location>Pune, Maharashtra</Location>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1003</EmployeeID>
+        <Name>Amit Verma</Name>
+        <Department>Finance</Department>
+        <Salary>55000</Salary>
+        <Location>Delhi, India</Location>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1004</EmployeeID>
+        <Name>Sneha Joshi</Name>
+        <Department>IT</Department>
+        <Salary>50000</Salary>
+        <Location>Bengaluru, Karnataka</Location>
+    </Employee>
+</Employees>

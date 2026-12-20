@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns1:Employees xmlns:ns1="urn:company:employees"
+               xmlns:ns2="urn:company:details">
+    <ns1:Employee ns1:status="Active">
+        <ns1:EmployeeID>EMP1001</ns1:EmployeeID>
+        <ns1:Name>Rahul Sharma</ns1:Name>
+        <ns2:Department>IT</ns2:Department>
+        <ns2:Salary>45000</ns2:Salary>
+    </ns1:Employee>
+    <ns1:Employee ns1:status="Active">
+        <ns1:EmployeeID>EMP1002</ns1:EmployeeID>
+        <ns1:Name>Priya Patil</ns1:Name>
+        <ns2:Department>HR</ns2:Department>
+        <ns2:Salary>40000</ns2:Salary>
+    </ns1:Employee>
+</ns1:Employees>

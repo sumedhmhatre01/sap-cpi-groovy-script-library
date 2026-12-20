@@ -1,0 +1,33 @@
+Message Body:
+Original message body unchanged.
+
+Generated Exchange Property 1:
+Name: HTTPStatusCode
+Type: Integer
+Value: 504
+
+Generated Exchange Property 2:
+Name: ErrorCode
+Type: String
+Value: RECEIVER_TIMEOUT
+
+Generated Exchange Property 3:
+Name: ErrorMessage
+Type: String
+Value: The receiver system did not respond in time.
+
+Generated Exchange Property 4:
+Name: ExceptionMapped
+Type: Boolean
+Value: true
+
+Generated Message Header:
+Name: CamelHttpResponseCode
+Type: Integer
+Value: 504
+
+Original CamelExceptionCaught Property:
+Preserved.
+
+Other Message Headers:
+Unchanged.

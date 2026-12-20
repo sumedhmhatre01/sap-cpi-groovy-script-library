@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Employees>
+    <Employee>
+        <EmployeeID>EMP1001</EmployeeID>
+        <Name>Rahul Sharma</Name>
+        <Department>IT</Department>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1002</EmployeeID>
+        <Name>Priya Patil</Name>
+        <Department>HR</Department>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1001</EmployeeID>
+        <Name>Rahul Sharma</Name>
+        <Department>IT</Department>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1003</EmployeeID>
+        <Name>Amit Verma</Name>
+        <Department>Finance</Department>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1002</EmployeeID>
+        <Name>Priya Patil</Name>
+        <Department>HR</Department>
+    </Employee>
+</Employees>

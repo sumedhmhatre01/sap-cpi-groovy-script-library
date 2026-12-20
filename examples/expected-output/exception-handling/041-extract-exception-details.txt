@@ -1,0 +1,42 @@
+Message Body:
+Unchanged.
+
+Message Headers:
+Unchanged.
+
+Generated Exchange Property 1:
+Name: ExceptionAvailable
+Type: Boolean
+Value: true
+
+Generated Exchange Property 2:
+Name: ExceptionType
+Type: String
+Value: java.lang.RuntimeException
+
+Generated Exchange Property 3:
+Name: ExceptionMessage
+Type: String
+Value: Unable to process purchase order.
+
+Generated Exchange Property 4:
+Name: RootCauseType
+Type: String
+Value: java.net.SocketTimeoutException
+
+Generated Exchange Property 5:
+Name: RootCauseMessage
+Type: String
+Value: Read timed out.
+
+Generated Exchange Property 6:
+Name: ExceptionTimestamp
+Type: String
+Value: 2026-12-20T10:30:45.123Z
+
+Note:
+The timestamp is generated dynamically
+during script execution.
+
+Original CamelExceptionCaught Property:
+Preserved.

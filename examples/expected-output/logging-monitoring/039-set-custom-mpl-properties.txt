@@ -1,0 +1,28 @@
+Message Body:
+Original message body unchanged.
+
+Message Headers:
+Unchanged.
+
+Message Processing Log (MPL):
+
+Custom Header Properties:
+SourceSystem: SAP_S4HANA
+TargetSystem: ERP_SYSTEM
+BusinessProcess: PurchaseOrder
+InterfaceID: IF_PO_001
+Environment: DEV
+
+Generated Exchange Property 1:
+Name: MPLPropertyStatus
+Type: String
+Value: SUCCESS
+
+Generated Exchange Property 2:
+Name: MPLPropertyCount
+Type: Integer
+Value: 5
+
+Possible Status Values:
+SUCCESS
+MPL_UNAVAILABLE

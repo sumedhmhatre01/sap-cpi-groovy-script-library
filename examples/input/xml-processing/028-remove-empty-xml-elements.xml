@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Employee>
+    <EmployeeID>EMP1001</EmployeeID>
+    <Name>Rahul Sharma</Name>
+    <Department>IT</Department>
+    <Email></Email>
+    <Phone/>
+    <MiddleName>   </MiddleName>
+    <Salary>45000</Salary>
+    <Bonus>0</Bonus>
+    <Active>false</Active>
+    <Address>
+        <City>Mumbai</City>
+        <State>Maharashtra</State>
+        <PostalCode/>
+        <Country>India</Country>
+    </Address>
+    <EmergencyContact>
+        <ContactName/>
+        <ContactNumber></ContactNumber>
+    </EmergencyContact>
+    <Remarks status="Pending"/>
+</Employee>

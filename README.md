@@ -1,124 +1,200 @@
 # SAP CPI Groovy Script Library
 
-![Development Status](https://img.shields.io/badge/Development-In%20Progress-orange)
-![Groovy](https://img.shields.io/badge/Language-Groovy-4298B8)
-![SAP](https://img.shields.io/badge/Platform-SAP%20Cloud%20Integration-0070F2)
-![Target](https://img.shields.io/badge/Target-100%20Scripts-blue)
+![Groovy](https://img.shields.io/badge/language-Groovy-4169A1) ![Scripts](https://img.shields.io/badge/scripts-50-007C83) ![Categories](https://img.shields.io/badge/categories-12-485B78) 
 
-A comprehensive collection of reusable Groovy scripts for SAP Integration Suite – Cloud Integration, covering message processing, data transformation, validation, logging, exception handling, security and enterprise integration scenarios.
+**50 Groovy scripts for SAP Integration Suite – Cloud Integration (SAP CPI).** Choose a script by task, configure its exchange properties, and compare the result with a sample message before using it in an integration flow.
 
-> **Repository updates are in progress.** This repository is under active development. New scripts, sample payloads, configuration examples and technical documentation will be added progressively until the planned collection of 100 scripts is complete.
+[Quick start](#quick-start) · [Worked example](#worked-example) · [Script catalog](#script-catalog) · 
 
-## Objectives
+## Find a script by task
 
-- Provide reusable Groovy reference implementations for SAP Cloud Integration.
-- Demonstrate common enterprise integration scenarios.
-- Include sample inputs, expected outputs and configuration examples where applicable.
-- Support learning, development and technical interview preparation.
-- Encourage maintainable and security-conscious integration scripting.
+| I need to… | Start here |
+|---|---|
+| Inspect a payload or pass values between steps | [Message body](#message-body) · [Headers and properties](#headers-and-properties) |
+| Transform records or prepare a file | [JSON](#json-processing) · [XML](#xml-processing) · [CSV and files](#csv-and-file-processing) |
+| Normalize timestamps or check required fields | [Date and time](#date-and-time) · [Validation](#data-validation) |
+| Trace a message or return a controlled error | [Logging](#logging-and-monitoring) · [Exception handling](#exception-handling) |
+| Mask sensitive fields or encode binary content | [Security and encoding](#security-and-encoding) |
+| Look up a mapped value or process OData V2 JSON | [Integration utilities](#integration-utilities) |
+| Calculate discounts, taxes and order totals | [Business processing](#business-processing) |
 
-## Development Progress
+## Quick start
 
-| Phase | Focus | Planned | Confirmed completed | Status |
-|---|---|---:|---:|---|
-| 1 | Message Fundamentals | 15 | 15 | Completed |
-| 2 | JSON and XML Processing | 21 | 0 | In Progress |
-| 3 | CSV, File and Date-Time Processing | 14 | 0 | Planned |
-| 4 | Validation, Logging and Monitoring | 16 | 0 | Planned |
-| 5 | Exception Handling and Security | 15 | 0 | Planned |
-| 6 | Integration Utilities and Business Processing | 19 | 0 | Planned |
-| **Total** | | **100** | **15** | **In Progress** |
+1. Choose a script from the catalog and review its required headers and exchange properties.
+2. Add the `.groovy` file as a script resource in your integration flow and assign it to a Groovy Script step. Use `processData` as the entry point.
+3. Set required exchange properties or headers before the script step, for example with a Content Modifier. Configuration JSON files are examples, not automatically loaded resources.
+4. In a non-production tenant, submit the sample input and compare the resulting body, headers and properties with the expected output. Compare JSON structurally rather than by whitespace or key order.
 
-Progress reflects confirmed file creation, not successful runtime testing. Script 016 (ParseJSONPayload) is the current implementation step.
+## Worked example
 
-## Script Categories
+**Keep only IT employees in a JSON array.** Add [019 · FilterJSONArray](scripts/json-processing/FilterJSONArray.groovy) after a Content Modifier. Set `FilterField` to `Department` and `FilterValue` to `IT` as constant string exchange properties.
 
-| Category | Planned scripts |
-|---|---:|
-| Message Body Operations | 7 |
-| Headers and Exchange Properties | 8 |
-| JSON Processing | 10 |
-| XML Processing | 11 |
-| CSV and File Processing | 7 |
-| Date and Time Processing | 7 |
-| Data Validation | 8 |
-| Logging and Monitoring | 8 |
-| Exception Handling | 7 |
-| Security and Encoding | 8 |
-| Integration Utilities | 9 |
-| Business Processing | 10 |
-
-## Repository Structure
-
-```text
-sap-cpi-groovy-script-library/
-├── scripts/                  # Groovy source files by category
-├── examples/
-│   ├── input/                # Sample input payloads
-│   ├── expected-output/      # Illustrative expected results
-│   └── configuration/        # Sample header and property settings
-├── docs/                     # Planned technical documentation
-│   └── categories/
-└── README.md
+```mermaid
+flowchart LR
+    A[JSON array] --> B[Content Modifier] --> C[FilterJSONArray] --> D[Matching records]
 ```
 
-Empty directories may not appear on GitHub until files are added.
+**Input**
 
-## Completed Script Catalog
+```json
+[
+  {"EmployeeID": "EMP1001", "Department": "IT"},
+  {"EmployeeID": "EMP1002", "Department": "HR"}
+]
+```
 
-| ID | Script | Purpose |
+**Expected body**
+
+```json
+[{"EmployeeID": "EMP1001", "Department": "IT"}]
+```
+
+Matching is case-sensitive. Change `FilterValue` to `it` and expect `[]` for this input. A missing or null field does not match.
+
+## Repository layout
+
+- `scripts/<category>/` — Groovy source files
+- `examples/input/<category>/` — sample messages
+- `examples/expected-output/<category>/` — illustrative results
+- `examples/configuration/` — configuration examples where required
+- `docs/` — reserved for implementation and category guides
+
+## Script catalog
+
+### Message Body
+
+| ID | Source | What it does |
 |---|---|---|
-| 001 | [ReadMessageBody](scripts/message-body/ReadMessageBody.groovy) | Read message text into an exchange property |
-| 002 | [ReplaceMessageBody](scripts/message-body/ReplaceMessageBody.groovy) | Replace message body with configured text |
-| 003 | [TrimMessageBody](scripts/message-body/TrimMessageBody.groovy) | Trim message text |
-| 004 | [CheckEmptyMessageBody](scripts/message-body/CheckEmptyMessageBody.groovy) | Identify empty message bodies |
-| 005 | [ConvertBodyToUpperCase](scripts/message-body/ConvertBodyToUpperCase.groovy) | Convert message text to uppercase |
-| 006 | [CalculatePayloadSize](scripts/message-body/CalculatePayloadSize.groovy) | Calculate payload size in bytes |
-| 007 | [RemoveUTF8BOM](scripts/message-body/RemoveUTF8BOM.groovy) | Remove a UTF-8 byte order mark |
-| 008 | [SetMessageHeaders](scripts/headers-properties/SetMessageHeaders.groovy) | Assign configured message headers |
-| 009 | [SetExchangeProperties](scripts/headers-properties/SetExchangeProperties.groovy) | Assign configured exchange properties |
-| 010 | [CopyHeaderToProperty](scripts/headers-properties/CopyHeaderToProperty.groovy) | Copy a header to an exchange property |
-| 011 | [CopyPropertyToHeader](scripts/headers-properties/CopyPropertyToHeader.groovy) | Copy a property to a message header |
-| 012 | [RemoveUnwantedHeaders](scripts/headers-properties/RemoveUnwantedHeaders.groovy) | Remove selected message headers |
-| 013 | [SetDefaultHeaderValues](scripts/headers-properties/SetDefaultHeaderValues.groovy) | Assign fallback header values |
-| 014 | [NormalizeHeaderValues](scripts/headers-properties/NormalizeHeaderValues.groovy) | Normalize selected header values |
-| 015 | [GenerateCorrelationId](scripts/headers-properties/GenerateCorrelationId.groovy) | Generate a correlation ID when missing or blank |
+| 001 | [ReadMessageBody.groovy](scripts/message-body/ReadMessageBody.groovy) | Store the original text in `OriginalMessageBody`. |
+| 002 | [ReplaceMessageBody.groovy](scripts/message-body/ReplaceMessageBody.groovy) | Replace the body with `ReplacementBody`. |
+| 003 | [TrimMessageBody.groovy](scripts/message-body/TrimMessageBody.groovy) | Trim surrounding whitespace. |
+| 004 | [CheckEmptyMessageBody.groovy](scripts/message-body/CheckEmptyMessageBody.groovy) | Set `IsBodyEmpty` for null or blank text. |
+| 005 | [ConvertBodyToUpperCase.groovy](scripts/message-body/ConvertBodyToUpperCase.groovy) | Convert text using locale-independent casing. |
+| 006 | [CalculatePayloadSize.groovy](scripts/message-body/CalculatePayloadSize.groovy) | Store the reported size in `PayloadSizeBytes`. |
+| 007 | [RemoveUTF8BOM.groovy](scripts/message-body/RemoveUTF8BOM.groovy) | Strip a leading UTF-8 byte order mark. |
 
-## Technologies
+### Headers and Properties
 
-- Groovy
-- SAP Integration Suite – Cloud Integration (SAP CPI)
-- SAP Cloud Integration Message API
-- Standard Java and Groovy libraries
-- JSON, XML and CSV
-- Git and GitHub
+| ID | Source | What it does |
+|---|---|---|
+| 008 | [SetMessageHeaders.groovy](scripts/headers-properties/SetMessageHeaders.groovy) | Apply a JSON object supplied in `HeadersToSet`. |
+| 009 | [SetExchangeProperties.groovy](scripts/headers-properties/SetExchangeProperties.groovy) | Set scalar properties from `PropertiesToSet`. |
+| 010 | [CopyHeaderToProperty.groovy](scripts/headers-properties/CopyHeaderToProperty.groovy) | Copy `SourceHeaderName` to `TargetPropertyName`. |
+| 011 | [CopyPropertyToHeader.groovy](scripts/headers-properties/CopyPropertyToHeader.groovy) | Copy `SourcePropertyName` to `TargetHeaderName` as text. |
+| 012 | [RemoveUnwantedHeaders.groovy](scripts/headers-properties/RemoveUnwantedHeaders.groovy) | Remove names listed in `HeadersToRemove`; verify removal in your tenant. |
+| 013 | [SetDefaultHeaderValues.groovy](scripts/headers-properties/SetDefaultHeaderValues.groovy) | Fill missing or blank headers from `DefaultHeaderValues`. |
+| 014 | [NormalizeHeaderValues.groovy](scripts/headers-properties/NormalizeHeaderValues.groovy) | Apply `HeaderNormalizationRules` in sequence. |
+| 015 | [GenerateCorrelationId.groovy](scripts/headers-properties/GenerateCorrelationId.groovy) | Preserve an existing `CorrelationId` or generate a UUID. |
 
-## How to Use
+### JSON Processing
 
-1. Select the required Groovy script from the appropriate category.
-2. Review its source code, prerequisites and sample files.
-3. Add a Groovy Script step to an SAP Cloud Integration iFlow.
-4. Upload and assign the selected script and configure its required headers or exchange properties.
-5. Validate the behavior using representative payloads in the target runtime before production use.
+| ID | Source | What it does |
+|---|---|---|
+| 016 | [ParseJSONPayload.groovy](scripts/json-processing/ParseJSONPayload.groovy) | Expose a parsed object or array as `ParsedJSONPayload`. |
+| 017 | [PrettyPrintJSON.groovy](scripts/json-processing/PrettyPrintJSON.groovy) | Indent JSON for inspection. |
+| 018 | [MinifyJSON.groovy](scripts/json-processing/MinifyJSON.groovy) | Serialize JSON without formatting whitespace. |
+| 019 | [FilterJSONArray.groovy](scripts/json-processing/FilterJSONArray.groovy) | Match a top-level `FilterField` against `FilterValue`. |
+| 020 | [RemoveDuplicateJSONRecords.groovy](scripts/json-processing/RemoveDuplicateJSONRecords.groovy) | Keep the first record for each `UniqueField` value. |
+| 021 | [RemoveNullJSONFields.groovy](scripts/json-processing/RemoveNullJSONFields.groovy) | Remove null object fields without changing array positions. |
+| 022 | [MergeJSONPayloads.groovy](scripts/json-processing/MergeJSONPayloads.groovy) | Merge objects or concatenate arrays using `AdditionalJSONPayload`. |
 
-Configuration JSON files are reference examples and are not automatically loaded by SAP Cloud Integration.
+### XML Processing
 
-## Runtime Compatibility and Testing
+| ID | Source | Required exchange properties |
+|---|---|---|
+| 023 | [ParseXMLPayload.groovy](scripts/xml-processing/ParseXMLPayload.groovy) | None |
+| 024 | [RemoveXMLNamespaces.groovy](scripts/xml-processing/RemoveXMLNamespaces.groovy) | None |
+| 025 | [ExtractXMLNodeValues.groovy](scripts/xml-processing/ExtractXMLNodeValues.groovy) | `NodeName` |
+| 026 | [FilterXMLRecords.groovy](scripts/xml-processing/FilterXMLRecords.groovy) | `RecordName`, `FilterField`, `FilterValue` |
+| 027 | [RemoveDuplicateXMLRecords.groovy](scripts/xml-processing/RemoveDuplicateXMLRecords.groovy) | `RecordName`, `UniqueField` |
+| 028 | [RemoveEmptyXMLElements.groovy](scripts/xml-processing/RemoveEmptyXMLElements.groovy) | None |
 
-Scripts are intended for SAP Cloud Integration. Compatibility with the target Groovy Script step version must be verified before use. No local build environment is required for browsing or editing the library.
+### CSV and File Processing
 
-The scripts are reference implementations. Expected outputs are illustrative, and SAP CPI runtime execution has not yet been performed. Production readiness, adapter behavior, performance and security must be validated independently.
+| ID | Source | Exchange properties |
+|---|---|---|
+| 029 | [ConvertCSVToJSON.groovy](scripts/csv-file-processing/ConvertCSVToJSON.groovy) | Optional `CSVDelimiter` |
+| 030 | [ConvertCSVToXML.groovy](scripts/csv-file-processing/ConvertCSVToXML.groovy) | Optional `CSVDelimiter`, `RootElement`, `RecordElement` |
+| 031 | [GenerateDynamicFileName.groovy](scripts/csv-file-processing/GenerateDynamicFileName.groovy) | Required `FilePrefix`, `FileExtension` |
 
-## Security Considerations
 
-Use trusted configuration, avoid committing credentials or confidential payloads, and review header handling, logging, input validation and resource consumption before production use.
+### Date and time
 
-## References
+| ID | Script | Exchange properties |
+|---|---|---|
+| 032 | [GenerateCurrentTimestamp.groovy](scripts/date-time/GenerateCurrentTimestamp.groovy) | Optional `TimestampFormat`, `TimeZone` (default UTC). Sets `CurrentTimestamp` and `CurrentEpochMillis`. |
+| 033 | [ConvertDateFormat.groovy](scripts/date-time/ConvertDateFormat.groovy) | Required `InputDate`, `InputDateFormat`, `OutputDateFormat`. Sets `ConvertedDate`. Use `uuuu` for strict year parsing. |
+| 034 | [ConvertTimeZone.groovy](scripts/date-time/ConvertTimeZone.groovy) | Required `InputDateTime`, `SourceTimeZone`, `TargetTimeZone`. Optional `InputDateTimeFormat`, `OutputDateTimeFormat`. Sets `ConvertedDateTime`. |
 
-- [SAP Integration Suite Documentation](https://help.sap.com/docs/integration-suite)
-- [SAP Cloud Integration Message API](https://help.sap.com/doc/a56f52e1a58e4e2bac7f7adbf45b2e26/Cloud/en-US/com/sap/gateway/ip/core/customdev/util/Message.html)
-- [Apache Groovy Documentation](https://groovy-lang.org/documentation.html)
+These scripts leave the message body unchanged. Script 034 expects a local date-time without an offset and rejects ambiguous or nonexistent local times during daylight saving transitions.
 
-## Repository Status
+### Data Validation
 
-**Development and repository updates are in progress.** The script catalog, examples and documentation will be expanded in subsequent updates.
+| ID | Script | Required exchange properties and behavior |
+|---|---|---|
+| 035 | [ValidateMandatoryJSONFields.groovy](scripts/data-validation/ValidateMandatoryJSONFields.groovy) | `MandatoryFields` (JSON array string). Checks top-level fields in a JSON object or array of objects. |
+| 036 | [ValidateMandatoryXMLFields.groovy](scripts/data-validation/ValidateMandatoryXMLFields.groovy) | `RecordName` and `MandatoryFields` (JSON array string). Checks direct child fields by local name. |
+| 037 | [ValidateFieldLength.groovy](scripts/data-validation/ValidateFieldLength.groovy) | `FieldLengthRules` (JSON object string with integer `min` and `max` per field). Checks non-null JSON strings, counting spaces and skipping missing fields. |
+
+Each validator preserves the message text and sets `IsValidationSuccessful` and `ValidationErrors`. Route or save results before running another validator because it overwrites both properties.
+
+### Logging and Monitoring
+
+| ID | Script | Configuration and behavior |
+|---|---|---|
+| 038 | [LogMessagePayload.groovy](scripts/logging-monitoring/LogMessagePayload.groovy) | Set `EnablePayloadLogging` to `true` to attach text to the Message Processing Log (MPL). Optional `AttachmentName` defaults to `MessagePayload`. Sets `PayloadLoggingStatus`. |
+| 039 | [SetCustomMPLProperties.groovy](scripts/logging-monitoring/SetCustomMPLProperties.groovy) | `CustomMPLProperties` (JSON object string) supplies searchable MPL custom headers. Sets `MPLPropertyStatus` and `MPLPropertyCount`. |
+| 040 | [LogBusinessIdentifiers.groovy](scripts/logging-monitoring/LogBusinessIdentifiers.groovy) | `BusinessIdentifierFields` (JSON array string) selects top-level fields from one JSON object. Check `BusinessIdentifierStatus` and `BusinessIdentifierCount` for partial or missing results. |
+
+Payload logging is off by default. Script 038 skips payloads larger than 100 KiB or of unknown size. Scripts 039 and 040 allow up to 10 entries with values up to 100 characters each. These are script limits, not SAP quotas. Use only approved non-sensitive data: field-name checks do not redact values.
+
+### Exception handling
+
+| ID | Script | Usage |
+|---|---|---|
+| 041 | [ExtractExceptionDetails.groovy](scripts/exception-handling/ExtractExceptionDetails.groovy) | Reads `CamelExceptionCaught` and records exception and root cause details in exchange properties. Keep raw messages internal. |
+| 042 | [GenerateJSONErrorResponse.groovy](scripts/exception-handling/GenerateJSONErrorResponse.groovy) | Builds a JSON response from `HTTPStatusCode`, `ErrorCode` and `ErrorMessage`. Reuses a valid `CorrelationId` or generates a UUID. |
+| 043 | [MapExceptionToHTTPStatus.groovy](scripts/exception-handling/MapExceptionToHTTPStatus.groovy) | Maps selected receiver timeouts to 504 and connection failures to 502. Defaults to 500. Sets `CamelHttpResponseCode` and the properties used by 042. |
+
+In a synchronous exception subprocess, run **041 → 043 → 042**. Use only approved public error messages. Verify the response status and body with your sender adapter; these mappings are library conventions, not SAP defaults.
+
+### Security and Encoding
+
+| ID | Script | Behavior and configuration |
+|---|---|---|
+| 044 | [EncodeBase64Payload.groovy](scripts/security-encoding/EncodeBase64Payload.groovy) | Encodes bytes or UTF-8 text as standard Base64. No configuration required. |
+| 045 | [DecodeBase64Payload.groovy](scripts/security-encoding/DecodeBase64Payload.groovy) | Decodes standard Base64 to bytes with `application/octet-stream`. Set the actual MIME type downstream if known. |
+| 046 | [MaskSensitiveJSONFields.groovy](scripts/security-encoding/MaskSensitiveJSONFields.groovy) | Requires `SensitiveFields` as a JSON array string. Recursively replaces matching fields without regard to case. Optional `MaskValue` defaults to `********`. |
+
+Base64 is not encryption. Both conversion scripts process the full payload in memory. Script 046 replaces the message body and masks only configured keys. Review the [masking configuration](examples/configuration/046-mask-sensitive-json-fields.json) before logging any output.
+
+### Integration Utilities
+
+| ID | Script | Configuration and behavior |
+|---|---|---|
+| 047 | [ExecuteValueMapping.groovy](scripts/integration-utilities/ExecuteValueMapping.groovy) | Requires a deployed Value Mapping artifact and `SourceAgency`, `SourceIdentifier`, `SourceValue`, `TargetAgency`, `TargetIdentifier`. Check `ValueMappingSuccessful` before using `MappedValue`. |
+| 048 | [BuildODataQueryOptions.groovy](scripts/integration-utilities/BuildODataQueryOptions.groovy) | Optional string properties: `ODataSelect`, `ODataFilter`, `ODataOrderBy`, `ODataTop`, `ODataSkip`, `ODataExpand`, `ODataInlineCount`, `ODataFormat`. Use trusted filters. Choose `ODataQueryOptions` or `ODataEncodedQueryOptions` to avoid double encoding. |
+| 049 | [ExtractODataV2Response.groovy](scripts/integration-utilities/ExtractODataV2Response.groovy) | Extracts JSON entities from `d` or collections from `d.results`. `RemoveODataMetadata` defaults to true. `ODataRecordCount` counts returned records; `ODataTotalCount` reflects the optional inline count. The script exposes `ODataNextLink` without fetching another page. |
+
+### Business Processing
+
+| ID | Source | Purpose |
+|---|---|---|
+| 050 | [CalculatePurchaseOrderTotal.groovy](scripts/business-processing/CalculatePurchaseOrderTotal.groovy) | Computes line amounts, discounts, tax and the order total. No configuration properties are required. |
+
+[Sample input](examples/input/business-processing/050-calculate-purchase-order-total.json) · [Expected output](examples/expected-output/business-processing/050-calculate-purchase-order-total.json)
+
+The sample order totals INR 121,540.00: subtotal 110,000.00 minus discounts of 7,000.00 plus tax of 18,540.00. The script applies tax after discounts and rounds each line to two decimal places using `HALF_UP`. It replaces existing calculated fields and `Summary`. These illustrative rules do not reproduce SAP MM pricing or currency-specific precision.
+
+## Development milestones
+
+| Phase | Scope | IDs | Prepared |
+|---|---|---|---:|
+| 1 | Message body and headers/properties | 001–015 | 15/15 |
+| 2 | JSON and XML processing | 016–028 | 13/13 |
+| 3 | CSV, files, dates and time zones | 029–034 | 6/6 |
+| 4 | Validation, logging and monitoring | 035–040 | 6/6 |
+| 5 | Exception handling, security and encoding | 041–046 | 6/6 |
+| 6 | Integration utilities and business processing | 047–050 | 4/4 |
+
+

@@ -1,0 +1,9 @@
+{
+    "ODataSelect": "EmployeeID,Name,Department,Salary",
+    "ODataFilter": "Department eq 'IT'",
+    "ODataOrderBy": "Salary desc",
+    "ODataTop": "10",
+    "ODataSkip": "0",
+    "ODataInlineCount": "allpages",
+    "ODataFormat": "json"
+}

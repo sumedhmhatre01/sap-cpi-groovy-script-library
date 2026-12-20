@@ -1,0 +1,60 @@
+{
+    "PurchaseOrderID": "PO1001",
+    "VendorID": "VEN1001",
+    "VendorName": "ABC Steel Suppliers",
+    "PlantCode": "1000",
+    "Currency": "INR",
+    "Items": [
+        {
+            "MaterialID": "MAT1001",
+            "MaterialName": "Steel Sheet",
+            "Quantity": 100,
+            "Unit": "KG",
+            "UnitPrice": 500,
+            "DiscountPercentage": 10,
+            "TaxPercentage": 18,
+            "GrossAmount": 50000.00,
+            "DiscountAmount": 5000.00,
+            "TaxableAmount": 45000.00,
+            "TaxAmount": 8100.00,
+            "ItemTotal": 53100.00
+        },
+        {
+            "MaterialID": "MAT1002",
+            "MaterialName": "Steel Rod",
+            "Quantity": 50,
+            "Unit": "KG",
+            "UnitPrice": 800,
+            "DiscountPercentage": 5,
+            "TaxPercentage": 18,
+            "GrossAmount": 40000.00,
+            "DiscountAmount": 2000.00,
+            "TaxableAmount": 38000.00,
+            "TaxAmount": 6840.00,
+            "ItemTotal": 44840.00
+        },
+        {
+            "MaterialID": "MAT1003",
+            "MaterialName": "Metal Plate",
+            "Quantity": 20,
+            "Unit": "EA",
+            "UnitPrice": 1000,
+            "DiscountPercentage": 0,
+            "TaxPercentage": 18,
+            "GrossAmount": 20000.00,
+            "DiscountAmount": 0.00,
+            "TaxableAmount": 20000.00,
+            "TaxAmount": 3600.00,
+            "ItemTotal": 23600.00
+        }
+    ],
+    "Summary": {
+        "ItemCount": 3,
+        "Subtotal": 110000.00,
+        "TotalDiscountAmount": 7000.00,
+        "TotalTaxableAmount": 103000.00,
+        "TotalTaxAmount": 18540.00,
+        "GrandTotal": 121540.00,
+        "Currency": "INR"
+    }
+}

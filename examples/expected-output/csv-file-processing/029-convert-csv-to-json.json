@@ -1,0 +1,30 @@
+[
+    {
+        "EmployeeID": "EMP1001",
+        "Name": "Rahul Sharma",
+        "Department": "IT",
+        "Salary": "45000",
+        "Location": "Mumbai, Maharashtra"
+    },
+    {
+        "EmployeeID": "EMP1002",
+        "Name": "Priya Patil",
+        "Department": "HR",
+        "Salary": "40000",
+        "Location": "Pune, Maharashtra"
+    },
+    {
+        "EmployeeID": "EMP1003",
+        "Name": "Amit Verma",
+        "Department": "Finance",
+        "Salary": "55000",
+        "Location": "Delhi, India"
+    },
+    {
+        "EmployeeID": "EMP1004",
+        "Name": "Sneha Joshi",
+        "Department": "IT",
+        "Salary": "50000",
+        "Location": "Bengaluru, Karnataka"
+    }
+]

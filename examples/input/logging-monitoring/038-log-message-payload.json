@@ -1,0 +1,8 @@
+{
+    "OrderID": "PO1001",
+    "MaterialID": "MAT1001",
+    "MaterialName": "Steel Sheet",
+    "Quantity": 100,
+    "Unit": "KG",
+    "Status": "Approved"
+}

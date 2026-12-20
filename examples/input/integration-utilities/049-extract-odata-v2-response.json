@@ -1,0 +1,37 @@
+{
+    "d": {
+        "__count": "3",
+        "results": [
+            {
+                "__metadata": {
+                    "uri": "https://example.com/odata/v2/Employees('EMP1001')",
+                    "type": "EmployeeService.Employee"
+                },
+                "EmployeeID": "EMP1001",
+                "Name": "Rahul Sharma",
+                "Department": "IT",
+                "Salary": "45000.00"
+            },
+            {
+                "__metadata": {
+                    "uri": "https://example.com/odata/v2/Employees('EMP1002')",
+                    "type": "EmployeeService.Employee"
+                },
+                "EmployeeID": "EMP1002",
+                "Name": "Priya Patil",
+                "Department": "HR",
+                "Salary": "40000.00"
+            },
+            {
+                "__metadata": {
+                    "uri": "https://example.com/odata/v2/Employees('EMP1003')",
+                    "type": "EmployeeService.Employee"
+                },
+                "EmployeeID": "EMP1003",
+                "Name": "Amit Verma",
+                "Department": "Finance",
+                "Salary": "55000.00"
+            }
+        ]
+    }
+}

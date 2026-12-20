@@ -1,0 +1,7 @@
+{
+    "InputDateTime": "2026-12-20 10:00:00",
+    "SourceTimeZone": "UTC",
+    "TargetTimeZone": "Asia/Kolkata",
+    "InputDateTimeFormat": "uuuu-MM-dd HH:mm:ss",
+    "OutputDateTimeFormat": "uuuu-MM-dd'T'HH:mm:ssXXX"
+}

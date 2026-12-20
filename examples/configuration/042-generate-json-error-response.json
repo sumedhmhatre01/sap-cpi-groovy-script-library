@@ -1,0 +1,10 @@
+{
+    "exchangeProperties": {
+        "ErrorCode": "RECEIVER_TIMEOUT",
+        "ErrorMessage": "The receiver system did not respond in time.",
+        "HTTPStatusCode": "504"
+    },
+    "headers": {
+        "CorrelationId": "CORR-PO-1001"
+    }
+}

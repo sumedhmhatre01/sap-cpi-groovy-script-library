@@ -1,0 +1,25 @@
+{
+    "EmployeeID": "EMP1001",
+    "Name": "Rahul Sharma",
+    "Email": "rahul@example.com",
+    "Password": "DummyPassword123",
+    "Department": "IT",
+    "Contact": {
+        "Phone": "0000000000",
+        "City": "Mumbai"
+    },
+    "Authentication": {
+        "AccessToken": "DUMMY_ACCESS_TOKEN",
+        "APIKey": "DUMMY_API_KEY"
+    },
+    "BankDetails": [
+        {
+            "BankName": "Sample Bank",
+            "AccountNumber": "000000000001"
+        },
+        {
+            "BankName": "Example Bank",
+            "AccountNumber": "000000000002"
+        }
+    ]
+}

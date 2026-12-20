@@ -1,0 +1,30 @@
+Execution Context:
+SAP Cloud Integration Exception Subprocess
+
+Message Body:
+{
+    "PurchaseOrderID": "PO1001",
+    "VendorID": "VEN1001",
+    "Amount": 50000
+}
+
+Runtime Exchange Property:
+
+Name: CamelExceptionCaught
+Type: java.lang.Throwable
+
+Illustrative Exception:
+java.lang.RuntimeException
+
+Exception Message:
+Unable to process purchase order.
+
+Underlying Root Cause:
+java.net.SocketTimeoutException
+
+Root Cause Message:
+Read timed out.
+
+Note:
+CamelExceptionCaught is populated by the
+integration runtime when an exception occurs.

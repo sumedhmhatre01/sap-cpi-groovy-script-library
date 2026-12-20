@@ -1,0 +1,7 @@
+{
+    "PurchaseOrderID": "PO1001",
+    "MaterialID": "MAT1001",
+    "PlantCode": "1000",
+    "Quantity": 100,
+    "Unit": "KG"
+}

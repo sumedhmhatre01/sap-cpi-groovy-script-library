@@ -1,0 +1,19 @@
+Message Body:
+Original message body unchanged.
+
+Generated Exchange Property:
+Name: ConvertedDate
+Type: String
+Value: 2026-12-20
+
+Input Date:
+20-12-2026
+
+Input Date Format:
+dd-MM-uuuu
+
+Output Date Format:
+uuuu-MM-dd
+
+Message Headers:
+Unchanged.

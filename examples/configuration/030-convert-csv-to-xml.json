@@ -1,0 +1,5 @@
+{
+    "CSVDelimiter": ",",
+    "RootElement": "Employees",
+    "RecordElement": "Employee"
+}

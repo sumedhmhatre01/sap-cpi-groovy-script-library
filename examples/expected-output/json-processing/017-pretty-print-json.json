@@ -1,0 +1,16 @@
+{
+    "EmployeeID": "EMP1001",
+    "Name": "Rahul Sharma",
+    "Department": "IT",
+    "Salary": 45000,
+    "Active": true,
+    "Address": {
+        "City": "Mumbai",
+        "Country": "India"
+    },
+    "Skills": [
+        "SAP CPI",
+        "Groovy",
+        "Python"
+    ]
+}

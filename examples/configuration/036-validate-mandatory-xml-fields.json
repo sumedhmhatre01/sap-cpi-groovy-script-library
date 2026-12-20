@@ -1,0 +1,4 @@
+{
+    "RecordName": "Employee",
+    "MandatoryFields": "[\"EmployeeID\",\"Name\",\"Department\",\"Salary\"]"
+}

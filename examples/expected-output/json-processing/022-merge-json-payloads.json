@@ -1,0 +1,10 @@
+{
+    "EmployeeID": "EMP1001",
+    "Name": "Rahul Sharma",
+    "Department": "IT",
+    "Salary": 45000,
+    "Email": "rahul@example.com",
+    "City": "Mumbai",
+    "Country": "India",
+    "Active": true
+}

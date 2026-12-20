@@ -1,0 +1,14 @@
+<Employee>
+    <EmployeeID>EMP1001</EmployeeID>
+    <Name>Rahul Sharma</Name>
+    <Department>IT</Department>
+    <Salary>45000</Salary>
+    <Bonus>0</Bonus>
+    <Active>false</Active>
+    <Address>
+        <City>Mumbai</City>
+        <State>Maharashtra</State>
+        <Country>India</Country>
+    </Address>
+    <Remarks status="Pending"/>
+</Employee>

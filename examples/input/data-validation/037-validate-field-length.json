@@ -1,0 +1,22 @@
+[
+    {
+        "EmployeeID": "EMP1001",
+        "Name": "Rahul Sharma",
+        "Department": "IT"
+    },
+    {
+        "EmployeeID": "EMP12",
+        "Name": "Priya Patil",
+        "Department": "HR"
+    },
+    {
+        "EmployeeID": "EMP1003",
+        "Name": "A",
+        "Department": "Finance"
+    },
+    {
+        "EmployeeID": "EMP1004",
+        "Name": "Sneha Joshi",
+        "Department": "Human Resource Management"
+    }
+]

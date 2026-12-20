@@ -1,0 +1,30 @@
+[
+    {
+        "EmployeeID": "EMP1001",
+        "Name": "Rahul Sharma",
+        "Department": "IT",
+        "Salary": 45000,
+        "Active": true
+    },
+    {
+        "EmployeeID": "EMP1002",
+        "Name": "Priya Patil",
+        "Department": "HR",
+        "Salary": 40000,
+        "Active": true
+    },
+    {
+        "EmployeeID": "EMP1003",
+        "Name": "Amit Verma",
+        "Department": "IT",
+        "Salary": 55000,
+        "Active": false
+    },
+    {
+        "EmployeeID": "EMP1004",
+        "Name": "Sneha Joshi",
+        "Department": "Finance",
+        "Salary": 50000,
+        "Active": true
+    }
+]

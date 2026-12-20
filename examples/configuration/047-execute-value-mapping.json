@@ -1,0 +1,7 @@
+{
+    "SourceAgency": "SAP_S4HANA",
+    "SourceIdentifier": "PlantCode",
+    "SourceValue": "1000",
+    "TargetAgency": "EXTERNAL_ERP",
+    "TargetIdentifier": "PlantID"
+}

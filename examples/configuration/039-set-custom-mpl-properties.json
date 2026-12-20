@@ -1,0 +1,3 @@
+{
+    "CustomMPLProperties": "{\"SourceSystem\":\"SAP_S4HANA\",\"TargetSystem\":\"ERP_SYSTEM\",\"BusinessProcess\":\"PurchaseOrder\",\"InterfaceID\":\"IF_PO_001\",\"Environment\":\"DEV\"}"
+}

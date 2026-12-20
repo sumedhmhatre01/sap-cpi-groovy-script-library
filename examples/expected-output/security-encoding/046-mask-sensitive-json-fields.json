@@ -1,0 +1,25 @@
+{
+    "EmployeeID": "EMP1001",
+    "Name": "Rahul Sharma",
+    "Email": "********",
+    "Password": "********",
+    "Department": "IT",
+    "Contact": {
+        "Phone": "********",
+        "City": "Mumbai"
+    },
+    "Authentication": {
+        "AccessToken": "********",
+        "APIKey": "********"
+    },
+    "BankDetails": [
+        {
+            "BankName": "Sample Bank",
+            "AccountNumber": "********"
+        },
+        {
+            "BankName": "Example Bank",
+            "AccountNumber": "********"
+        }
+    ]
+}

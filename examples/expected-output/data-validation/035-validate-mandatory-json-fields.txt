@@ -1,0 +1,26 @@
+Message Body:
+Original JSON content unchanged.
+
+Generated Exchange Property 1:
+Name: IsValidationSuccessful
+Type: Boolean
+Value: false
+
+Generated Exchange Property 2:
+Name: ValidationErrors
+Type: List<String>
+Value:
+[
+    "Record 2: Empty field 'Name'.",
+    "Record 3: Missing field 'Department'.",
+    "Record 4: Empty field 'EmployeeID'."
+]
+
+Message Headers:
+Unchanged.
+
+Validation Summary:
+Total Records: 4
+Valid Records: 1
+Invalid Records: 3
+Total Validation Errors: 3

@@ -1,0 +1,36 @@
+{
+    "PurchaseOrderID": "PO1001",
+    "VendorID": "VEN1001",
+    "VendorName": "ABC Steel Suppliers",
+    "PlantCode": "1000",
+    "Currency": "INR",
+    "Items": [
+        {
+            "MaterialID": "MAT1001",
+            "MaterialName": "Steel Sheet",
+            "Quantity": 100,
+            "Unit": "KG",
+            "UnitPrice": 500,
+            "DiscountPercentage": 10,
+            "TaxPercentage": 18
+        },
+        {
+            "MaterialID": "MAT1002",
+            "MaterialName": "Steel Rod",
+            "Quantity": 50,
+            "Unit": "KG",
+            "UnitPrice": 800,
+            "DiscountPercentage": 5,
+            "TaxPercentage": 18
+        },
+        {
+            "MaterialID": "MAT1003",
+            "MaterialName": "Metal Plate",
+            "Quantity": 20,
+            "Unit": "EA",
+            "UnitPrice": 1000,
+            "DiscountPercentage": 0,
+            "TaxPercentage": 18
+        }
+    ]
+}

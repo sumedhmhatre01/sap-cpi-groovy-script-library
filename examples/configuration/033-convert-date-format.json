@@ -1,0 +1,5 @@
+{
+    "InputDate": "20-12-2026",
+    "InputDateFormat": "dd-MM-uuuu",
+    "OutputDateFormat": "uuuu-MM-dd"
+}

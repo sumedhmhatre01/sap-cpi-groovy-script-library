@@ -1,0 +1,5 @@
+{
+    "RecordName": "Employee",
+    "FilterField": "Department",
+    "FilterValue": "IT"
+}

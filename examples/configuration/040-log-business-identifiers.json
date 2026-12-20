@@ -1,0 +1,3 @@
+{
+    "BusinessIdentifierFields": "[\"PurchaseOrderID\",\"VendorID\",\"MaterialID\",\"PlantID\"]"
+}

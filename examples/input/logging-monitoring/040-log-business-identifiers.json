@@ -1,0 +1,11 @@
+{
+    "PurchaseOrderID": "PO1001",
+    "VendorID": "VEN1001",
+    "MaterialID": "MAT1001",
+    "PlantID": "PL1001",
+    "Quantity": 100,
+    "Unit": "KG",
+    "Amount": 50000,
+    "Currency": "INR",
+    "Status": "Approved"
+}

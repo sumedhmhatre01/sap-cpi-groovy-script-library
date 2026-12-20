@@ -1,0 +1,8 @@
+{
+    "PurchaseOrderID": "PO1001",
+    "MaterialID": "MAT1001",
+    "VendorID": "VEN1001",
+    "Quantity": 100,
+    "Unit": "KG",
+    "Status": "Approved"
+}

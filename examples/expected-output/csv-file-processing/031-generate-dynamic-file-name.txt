@@ -1,0 +1,22 @@
+Message Body:
+Original message body unchanged.
+
+Generated Header:
+Name: CamelFileName
+Type: String
+Value: Employee_Report_20261220_103045_123_550e8400e29b41d4a716446655440000.csv
+
+Generated Exchange Property:
+Name: GeneratedFileName
+Type: String
+Value: Employee_Report_20261220_103045_123_550e8400e29b41d4a716446655440000.csv
+
+File Name Pattern:
+{FilePrefix}_{yyyyMMdd_HHmmss_SSS}_{UUID}.{FileExtension}
+
+Timestamp Time Zone:
+UTC
+
+Note:
+Timestamp and UUID are generated dynamically.
+Actual values will vary with each execution.

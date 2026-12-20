@@ -1,0 +1,14 @@
+<Employees>
+    <Employee>
+        <EmployeeID>EMP1001</EmployeeID>
+        <Name>Rahul Sharma</Name>
+        <Department>IT</Department>
+        <Salary>45000</Salary>
+    </Employee>
+    <Employee>
+        <EmployeeID>EMP1003</EmployeeID>
+        <Name>Amit Verma</Name>
+        <Department>IT</Department>
+        <Salary>55000</Salary>
+    </Employee>
+</Employees>

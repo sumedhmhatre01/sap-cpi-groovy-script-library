@@ -1,0 +1,24 @@
+Message Body:
+Unchanged.
+
+Message Headers:
+Unchanged.
+
+Generated Exchange Property 1:
+Name: ODataQueryOptions
+Type: String
+
+Value:
+$select=EmployeeID,Name,Department,Salary&$filter=Department eq 'IT'&$orderby=Salary desc&$top=10&$skip=0&$inlinecount=allpages&$format=json
+
+Generated Exchange Property 2:
+Name: ODataEncodedQueryOptions
+Type: String
+
+Value:
+$select=EmployeeID%2CName%2CDepartment%2CSalary&$filter=Department%20eq%20%27IT%27&$orderby=Salary%20desc&$top=10&$skip=0&$inlinecount=allpages&$format=json
+
+Generated Exchange Property 3:
+Name: ODataQueryOptionCount
+Type: Integer
+Value: 7

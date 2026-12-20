@@ -1,0 +1,22 @@
+Message Body:
+Original message body unchanged.
+
+Generated Exchange Property:
+Name: ConvertedDateTime
+Type: String
+Value: 2026-12-20T15:30:00+05:30
+
+Input Date-Time:
+2026-12-20 10:00:00
+
+Source Time Zone:
+UTC
+
+Target Time Zone:
+Asia/Kolkata
+
+Output Date-Time:
+2026-12-20T15:30:00+05:30
+
+Message Headers:
+Unchanged.

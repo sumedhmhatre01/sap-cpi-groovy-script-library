@@ -1,0 +1,23 @@
+Message Body:
+Original message body unchanged.
+
+Generated Exchange Property 1:
+Name: CurrentTimestamp
+Type: String
+Value: 2026-12-20T15:30:00.000+05:30
+
+Generated Exchange Property 2:
+Name: CurrentEpochMillis
+Type: Long
+Value: 1797760800000
+
+Message Headers:
+Unchanged.
+
+Time Zone:
+Asia/Kolkata
+
+Note:
+Timestamp and epoch milliseconds are generated
+dynamically from the same instant.
+Actual values will vary with each execution.

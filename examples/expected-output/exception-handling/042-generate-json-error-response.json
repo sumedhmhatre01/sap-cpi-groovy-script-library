@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "RECEIVER_TIMEOUT",
+        "message": "The receiver system did not respond in time.",
+        "httpStatus": 504
+    },
+    "correlationId": "CORR-PO-1001",
+    "timestamp": "2026-12-20T10:30:45.123Z"
+}

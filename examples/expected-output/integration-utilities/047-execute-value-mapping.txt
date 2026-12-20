@@ -1,0 +1,30 @@
+Message Body:
+Original message body unchanged.
+
+Message Headers:
+Unchanged.
+
+Value Mapping Lookup:
+
+Source Agency: SAP_S4HANA
+Source Identifier: PlantCode
+Source Value: 1000
+
+Target Agency: EXTERNAL_ERP
+Target Identifier: PlantID
+
+Generated Exchange Property 1:
+Name: MappedValue
+Type: String
+Value: PLANT_MUMBAI
+
+Generated Exchange Property 2:
+Name: ValueMappingSuccessful
+Type: Boolean
+Value: true
+
+Expected Result When Mapping Is Not Found
+and the API returns null:
+
+MappedValue: Empty String
+ValueMappingSuccessful: false

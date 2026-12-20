@@ -1,0 +1,5 @@
+EmployeeID,Name,Department,Salary,Location
+EMP1001,Rahul Sharma,IT,45000,"Mumbai, Maharashtra"
+EMP1002,Priya Patil,HR,40000,"Pune, Maharashtra"
+EMP1003,Amit Verma,Finance,55000,"Delhi, India"
+EMP1004,Sneha Joshi,IT,50000,"Bengaluru, Karnataka"

@@ -1,0 +1,32 @@
+Message Body:
+Original JSON content unchanged.
+
+Generated Exchange Property:
+Name: PayloadLoggingStatus
+Type: String
+Value: LOGGED
+
+Message Processing Log (MPL):
+Attachment Name: PurchaseOrderPayload
+Content Type: text/plain
+
+Attachment Content:
+{
+    "OrderID": "PO1001",
+    "MaterialID": "MAT1001",
+    "MaterialName": "Steel Sheet",
+    "Quantity": 100,
+    "Unit": "KG",
+    "Status": "Approved"
+}
+
+Message Headers:
+Unchanged.
+
+Possible Logging Status Values:
+LOGGED
+DISABLED
+SKIPPED_EMPTY_BODY
+SKIPPED_SIZE_LIMIT
+SKIPPED_UNKNOWN_SIZE
+MPL_UNAVAILABLE

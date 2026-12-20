@@ -1,0 +1,26 @@
+Message Body:
+Original JSON content unchanged.
+
+Generated Exchange Property 1:
+Name: IsValidationSuccessful
+Type: Boolean
+Value: false
+
+Generated Exchange Property 2:
+Name: ValidationErrors
+Type: List<String>
+Value:
+[
+    "Record 2: Field 'EmployeeID' must contain at least 7 characters.",
+    "Record 3: Field 'Name' must contain at least 3 characters.",
+    "Record 4: Field 'Department' must not exceed 20 characters."
+]
+
+Message Headers:
+Unchanged.
+
+Validation Summary:
+Total Records: 4
+Valid Records: 1
+Invalid Records: 3
+Total Validation Errors: 3

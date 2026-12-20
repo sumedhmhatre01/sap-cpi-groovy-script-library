@@ -1,0 +1,4 @@
+{
+    "SensitiveFields": "[\"Password\",\"Email\",\"Phone\",\"AccessToken\",\"APIKey\",\"AccountNumber\"]",
+    "MaskValue": "********"
+}

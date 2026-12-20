@@ -1,0 +1,3 @@
+{
+    "MandatoryFields": "[\"EmployeeID\",\"Name\",\"Department\",\"Salary\"]"
+}

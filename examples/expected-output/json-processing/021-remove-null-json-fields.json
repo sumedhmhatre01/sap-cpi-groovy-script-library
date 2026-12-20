@@ -1,0 +1,23 @@
+{
+    "EmployeeID": "EMP1001",
+    "Name": "Rahul Sharma",
+    "Department": "IT",
+    "Salary": 45000,
+    "Bonus": 0,
+    "Active": false,
+    "Remarks": "",
+    "Address": {
+        "City": "Mumbai",
+        "State": "Maharashtra",
+        "Country": "India"
+    },
+    "Skills": [
+        {
+            "SkillName": "SAP CPI"
+        },
+        {
+            "SkillName": "Groovy",
+            "Experience": 2
+        }
+    ]
+}
